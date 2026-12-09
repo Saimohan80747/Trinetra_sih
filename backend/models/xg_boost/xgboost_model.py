@@ -6,6 +6,7 @@ import joblib
 
 
 
+
 def train_xgboost_model(X_train_scaled, y_train, X_test_scaled, y_test):
 
     xgb_classifier = xgb.XGBClassifier(random_state=42)
